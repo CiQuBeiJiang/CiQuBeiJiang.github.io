@@ -18,7 +18,7 @@ hide:
       <p class="home-kicker">私人档案 / ROLL_07</p>
       <p class="home-title">CiQuBeiJiang</p>
       <p class="home-title-cn">此去北疆</p>
-      <p class="home-line">光从笔记、底片和未完成的模型之间慢慢渗出来。</p>
+      <p class="home-line">慢慢写，慢慢拍。</p>
       <p class="home-meta"><span id="home-live-time">NANJING / --:--</span><span>阅读 · 摄影 · 写作 · 机器学习</span></p>
     </div>
 
@@ -130,7 +130,7 @@ hide:
 
     <section class="mag-note">
       <p class="mag-label">编者按</p>
-      <p class="mag-note-text">光从笔记、底片和未完成的模型之间慢慢渗出来。</p>
+      <p class="mag-note-text">慢慢写，慢慢拍。</p>
     </section>
 
     <nav class="mag-depts" aria-label="栏目">
