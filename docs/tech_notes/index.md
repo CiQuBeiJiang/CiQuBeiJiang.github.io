@@ -1,5 +1,3 @@
 # 技术札记
 
-基础技术笔记存档。
-
-Git · Markdown · LaTeX · 其他
+常用工具的速查笔记：Git、Markdown、LaTeX。

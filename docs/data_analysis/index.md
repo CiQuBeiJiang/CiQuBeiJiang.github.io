@@ -1,7 +1,5 @@
 # 数据分析
 
-用 Python 让数据说话。
+用 Python 做数据分析的笔记，主要用 Pandas、Matplotlib 和 Seaborn。
 
-Pandas · Matplotlib · Seaborn
-
-从清洗到可视化，重点是「应用」——如何让数据讲述故事，而不只是跑通代码。
+从数据清洗到画图，偏实际操作。
