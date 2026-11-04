@@ -59,16 +59,23 @@
     [".layout-archive .home-title", ".layout-archive .home-title-cn"].forEach(function (sel) {
         var el = document.querySelector(sel);
         if (!el) return;
-        var chars = Array.from(el.textContent.trim());
+        var words = el.textContent.trim().split(/\s+/);
         el.setAttribute("aria-label", el.textContent.trim());
         el.textContent = "";
-        chars.forEach(function (ch) {
-            var s = document.createElement("span");
-            s.className = "film-char";
-            s.setAttribute("aria-hidden", "true");
-            s.textContent = ch;
-            s.style.setProperty("--i", start++);
-            el.appendChild(s);
+        // 逐字拆开后每个字都能换行，按词包一层，英文才不会在词中间断开
+        words.forEach(function (word, n) {
+            if (n) el.appendChild(document.createTextNode(" "));
+            var w = document.createElement("span");
+            w.className = "film-word";
+            Array.from(word).forEach(function (ch) {
+                var s = document.createElement("span");
+                s.className = "film-char";
+                s.setAttribute("aria-hidden", "true");
+                s.textContent = ch;
+                s.style.setProperty("--i", start++);
+                w.appendChild(s);
+            });
+            el.appendChild(w);
         });
         start += 3;
         el.classList.add("is-split");

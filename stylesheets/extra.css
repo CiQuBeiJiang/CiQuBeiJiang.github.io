@@ -3159,9 +3159,41 @@ body:not(:has(.home-v2, .page-cover-archive)) .md-footer-meta .md-social__link:h
     will-change: transform;
 }
 
+.film-word {
+    display: inline-block;
+    white-space: nowrap;
+}
+
 @media (hover: none), (prefers-reduced-motion: reduce) {
     .film-motion .layout-archive .home-hero-text,
     .film-motion .layout-archive .home-hero-text > * {
         transform: none;
     }
+}
+
+/* 首页没有顶栏，语言切换单独放在右下角，所有主题都看得到 */
+.home-lang {
+    position: fixed;
+    right: 1.2rem;
+    bottom: 1.2rem;
+    z-index: 10;
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.35rem 0.7rem;
+    border: 1px solid color-mix(in srgb, var(--site-ink) 16%, transparent);
+    background: var(--site-paper);
+    font-family: "SFMono-Regular", "Cascadia Mono", "Fira Code", monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    color: var(--site-fade);
+}
+
+.md-typeset .home-lang a {
+    color: var(--site-fade);
+}
+
+.md-typeset .home-lang a:hover,
+.md-typeset .home-lang a:focus-visible,
+.md-typeset .home-lang a[aria-current] {
+    color: var(--site-ink);
 }
