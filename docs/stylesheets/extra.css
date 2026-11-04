@@ -3171,20 +3171,26 @@ body:not(:has(.home-v2, .page-cover-archive)) .md-footer-meta .md-social__link:h
     }
 }
 
-/* 首页没有顶栏，语言切换单独放在右下角，所有主题都看得到 */
+/* 首页没有顶栏，语言切换放在首屏右上角，随首屏滚走 */
+body:has(.page-home-archive) .md-content__inner {
+    position: relative;
+}
+
 .home-lang {
-    position: fixed;
-    right: 1.2rem;
-    bottom: 1.2rem;
-    z-index: 10;
+    --home-lang-top: calc(26px + 1rem);
+    --home-lang-right: 1.6rem;
+    position: absolute;
+    top: var(--home-lang-top);
+    right: var(--home-lang-right);
+    z-index: 5;
     display: flex;
-    gap: 0.5rem;
-    padding: 0.35rem 0.7rem;
-    border: 1px solid color-mix(in srgb, var(--site-ink) 16%, transparent);
-    background: var(--site-paper);
+    align-items: baseline;
+    gap: 0.45rem;
     font-family: "SFMono-Regular", "Cascadia Mono", "Fira Code", monospace;
     font-size: 0.68rem;
-    letter-spacing: 0.12em;
+    line-height: 1.4;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
     color: var(--site-fade);
 }
 
@@ -3193,7 +3199,64 @@ body:not(:has(.home-v2, .page-cover-archive)) .md-footer-meta .md-social__link:h
 }
 
 .md-typeset .home-lang a:hover,
-.md-typeset .home-lang a:focus-visible,
+.md-typeset .home-lang a:focus-visible {
+    color: var(--site-ink);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+}
+
 .md-typeset .home-lang a[aria-current] {
     color: var(--site-ink);
+    text-decoration: none;
+}
+
+/* 时间机器、编辑部有自己的顶栏：切换并入顶栏最右端 */
+:root[data-site-theme="timemachine"] .home-lang {
+    --home-lang-top: 2.3rem;
+    --home-lang-right: max(7vw, calc((100% - 1240px) / 2));
+}
+
+:root[data-site-theme="timemachine"] .tm-bar {
+    box-sizing: border-box;
+    padding-right: 5.2rem;
+}
+
+:root[data-site-theme="editorial"] .home-lang {
+    --home-lang-top: 0.9rem;
+    --home-lang-right: max(7vw, calc((100% - 1240px) / 2));
+}
+
+:root[data-site-theme="editorial"] .mag-top {
+    padding-right: 5.2rem;
+}
+
+@media screen and (max-width: 600px) {
+    .home-lang {
+        --home-lang-top: calc(20px + 16px);
+        --home-lang-right: 16px;
+    }
+}
+
+/* 窄屏顶栏放不下，切换单独占一行 */
+@media screen and (max-width: 960px) {
+    :root[data-site-theme="timemachine"] .home-lang,
+    :root[data-site-theme="editorial"] .home-lang {
+        --home-lang-top: 16px;
+        --home-lang-right: 16px;
+    }
+
+    :root[data-site-theme="timemachine"] .tm-bar,
+    :root[data-site-theme="editorial"] .mag-top {
+        padding-right: 0;
+    }
+
+    :root[data-site-theme="timemachine"] .layout-tm,
+    :root[data-site-theme="editorial"] .layout-mag {
+        padding-top: 48px;
+    }
+}
+
+/* 首页不显示修订日期 */
+body:has(.page-home-archive) .md-source-file {
+    display: none;
 }
