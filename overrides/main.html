@@ -1,6 +1,19 @@
 {% extends "base.html" %}
 
 {% block extrahead %}
+  {% if page and page.file.src_uri == "index.md" %}
+    <script>
+      // 默认打开英文首页；选过中文的访客留在中文
+      (function () {
+        if (location.pathname !== "/" && location.pathname !== "/index.html") return;
+        var lang = null;
+        try {
+          lang = localStorage.getItem("site-lang");
+        } catch (e) {}
+        if (lang !== "zh") location.replace("/en/" + location.search + location.hash);
+      })();
+    </script>
+  {% endif %}
   {{ super() }}
   <script>
     (function () {
