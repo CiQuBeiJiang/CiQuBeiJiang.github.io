@@ -130,6 +130,34 @@ copyright: Copyright &copy; 2026 ciqubeijiang. All rights reserved.
 
 plugins:
   - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: zh
+          default: true
+          name: 中文
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: North from Here
+          nav_translations:
+            个人简介: Profile
+            网站信息: Site Info
+            阅读: Reading
+            文学: Literature
+            哲学: Philosophy
+            阅读笔记: Reading Notes
+            随笔: Essays
+            研究: Research
+            机器学习: Machine Learning
+            数据分析: Data Analysis
+            运筹优化: Optimization
+            技术札记: Tech Notes
+            首页: Overview
   - glightbox
   - statistics
   - minify: 

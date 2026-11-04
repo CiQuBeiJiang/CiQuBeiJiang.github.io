@@ -17,6 +17,18 @@
   </script>
 {% endblock %}
 
+{% block content %}
+  {{ super() }}
+  {% if page.file.src_uri in ["index.md", "index.en.md"] %}
+    {% set is_en = page.file.src_uri == "index.en.md" %}
+    <nav class="home-lang" aria-label="Language">
+      <a href="{{ '../' if is_en else './' }}" lang="zh"{% if not is_en %} aria-current="page"{% endif %}>中</a>
+      <span aria-hidden="true">/</span>
+      <a href="{{ './' if is_en else 'en/' }}" lang="en"{% if is_en %} aria-current="page"{% endif %}>EN</a>
+    </nav>
+  {% endif %}
+{% endblock %}
+
 {% block scripts %}
   {{ super() }}
   <script>
