@@ -6,3 +6,12 @@ document.addEventListener("DOMContentLoaded", function () {
     link.setAttribute("href", homepage);
   });
 });
+
+// 记住访客选的语言：首页切换和顶栏语言菜单的链接都带 hreflang
+document.addEventListener("click", function (event) {
+  const link = event.target.closest && event.target.closest("a[hreflang]");
+  if (!link) return;
+  try {
+    localStorage.setItem("site-lang", link.getAttribute("hreflang"));
+  } catch (e) {}
+});
