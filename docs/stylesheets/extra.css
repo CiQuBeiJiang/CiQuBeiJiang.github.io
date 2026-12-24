@@ -1999,7 +1999,8 @@ body:has(.page-home-archive) .md-content__inner > div[style*="margin-top: -30px"
     }
 
     .tm-nav {
-        gap: 1.1rem;
+        flex-wrap: wrap;
+        gap: 0.4rem 1.1rem;
         font-size: 0.76rem;
         letter-spacing: 0.12em;
     }
@@ -2846,7 +2847,7 @@ body:not(:has(.home-v2, .page-cover-archive)) .md-footer-meta .md-social__link:h
 
 .mag-depts {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     border-bottom: 3px solid var(--mag-ink);
 }
 

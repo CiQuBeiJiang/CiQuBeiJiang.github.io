@@ -93,6 +93,7 @@ hide:
       <a href="about/">Profile</a>
       <a href="site_info/">Site Info</a>
       <a href="/Dream/">Dreamways</a>
+      <a href="https://ciqubeijiang.cn/3d-earth-travel-journal/">Huanji</a>
       <a href="https://github.com/ciqubeijiang">GitHub</a>
       <a href="mailto:1724961030@qq.com">Email</a>
     </nav>
@@ -138,6 +139,7 @@ hide:
       <a href="diary/"><span class="mag-num">02</span><span class="mag-dname">Essays</span><span class="mag-ddesc">Personal writing, observations, fragments, and unfinished thoughts.</span></a>
       <a href="research/"><span class="mag-num">03</span><span class="mag-dname">Research</span><span class="mag-ddesc">Machine learning, data analysis, optimization, and tech notes.</span></a>
       <a href="/Dream/"><span class="mag-num">04</span><span class="mag-dname">Dreamways</span><span class="mag-ddesc">The Moon Library, a small web page about dreams.</span></a>
+      <a href="https://ciqubeijiang.cn/3d-earth-travel-journal/"><span class="mag-num">05</span><span class="mag-dname">Huanji</span><span class="mag-ddesc">A 3D globe of the places I've been, with photos and notes.</span></a>
     </nav>
 
     <footer class="mag-foot">
@@ -159,6 +161,7 @@ hide:
         <a href="diary/">Essays</a>
         <a href="research/">Research</a>
         <a href="/Dream/">Dreamways</a>
+        <a href="https://ciqubeijiang.cn/3d-earth-travel-journal/">Huanji</a>
         <a href="about/">About</a>
       </nav>
     </header>

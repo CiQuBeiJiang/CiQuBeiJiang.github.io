@@ -93,6 +93,7 @@ hide:
       <a href="about/">个人简介</a>
       <a href="site_info/">网站信息</a>
       <a href="/Dream/">梦途 Dreamways</a>
+      <a href="https://ciqubeijiang.cn/3d-earth-travel-journal/">寰迹 Huanji</a>
       <a href="https://github.com/ciqubeijiang">GitHub</a>
       <a href="mailto:1724961030@qq.com">Email</a>
     </nav>
@@ -138,6 +139,7 @@ hide:
       <a href="diary/"><span class="mag-num">02</span><span class="mag-dname">随笔</span><span class="mag-ddesc">个人文章、观察、片段与尚未完成的想法。</span></a>
       <a href="research/"><span class="mag-num">03</span><span class="mag-dname">研究</span><span class="mag-ddesc">机器学习、数据分析、运筹优化与技术札记。</span></a>
       <a href="/Dream/"><span class="mag-num">04</span><span class="mag-dname">梦途</span><span class="mag-ddesc">月亮图书馆，一个关于梦的小网页。</span></a>
+      <a href="https://ciqubeijiang.cn/3d-earth-travel-journal/"><span class="mag-num">05</span><span class="mag-dname">寰迹</span><span class="mag-ddesc">把走过的地方和照片，放在一颗 3D 地球上。</span></a>
     </nav>
 
     <footer class="mag-foot">
@@ -159,6 +161,7 @@ hide:
         <a href="diary/">随笔</a>
         <a href="research/">研究</a>
         <a href="/Dream/">梦途</a>
+        <a href="https://ciqubeijiang.cn/3d-earth-travel-journal/">寰迹</a>
         <a href="about/">关于</a>
       </nav>
     </header>
