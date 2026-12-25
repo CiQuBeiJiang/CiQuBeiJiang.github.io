@@ -12,4 +12,4 @@ statistics: false
 ## 联系
 
 - GitHub：[ciqubeijiang](https://github.com/ciqubeijiang)
-- 邮箱：[1724961030@qq.com](mailto:1724961030@qq.com)
+- 邮箱：[xiaoyu.xavier.yang@gmail.com](mailto:xiaoyu.xavier.yang@gmail.com)

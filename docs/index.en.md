@@ -95,7 +95,7 @@ hide:
       <a href="/Dream/">Dreamways</a>
       <a href="https://ciqubeijiang.cn/3d-earth-travel-journal/">Huanji</a>
       <a href="https://github.com/ciqubeijiang">GitHub</a>
-      <a href="mailto:1724961030@qq.com">Email</a>
+      <a href="mailto:xiaoyu.xavier.yang@gmail.com">Email</a>
     </nav>
     <p>© 2026 CiQuBeiJiang · Nanjing</p>
   </footer>
@@ -148,7 +148,7 @@ hide:
         <a href="about/">Profile</a>
         <a href="site_info/">Site Info</a>
         <a href="https://github.com/ciqubeijiang">GitHub</a>
-        <a href="mailto:1724961030@qq.com">Email</a>
+        <a href="mailto:xiaoyu.xavier.yang@gmail.com">Email</a>
       </nav>
     </footer>
   </div>
